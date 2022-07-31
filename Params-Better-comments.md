@@ -1,6 +1,6 @@
 ## **Add below settings to your vscode settings.json file and don't forget to install the vs code plugin [better comments]**
 
-`"better-comments.tags": [
+```"better-comments.tags": [
     {
       "tag": "!",
       "color": "#FF2D00",
@@ -73,4 +73,4 @@
       "strikethrough": false,
       "backgroundColor": "transparent"
     }
-  ]`
+  ]```
